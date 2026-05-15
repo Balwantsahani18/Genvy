@@ -1,0 +1,1 @@
+import{View,Text,StyleSheet}from 'react-native';export default function CreateScreen(){return(<View style={s.c}><Text style={s.t}>CreateScreen</Text></View>);}const s=StyleSheet.create({c:{flex:1,backgroundColor:'#1e1b2e',alignItems:'center',justifyContent:'center'},t:{color:'#e8d5f5',fontSize:18,fontWeight:'700'}});
